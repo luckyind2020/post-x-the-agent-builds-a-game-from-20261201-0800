@@ -1,0 +1,44 @@
+# ⭐ Star Catcher — built from one prompt
+
+[![make.fun · post-x-the-agent-builds-a-game-from-20261201-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/luckyind2020/post-x-the-agent-builds-a-game-from-20261201-0800/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/luckyind2020/post-x-the-agent-builds-a-game-from-20261201-0800/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+
+A tiny browser game an AI coding agent built from **one prompt**:
+
+> Build a tiny browser game: catch falling stars in a basket with arrow keys, 60-second timer, score and game over screen.
+
+Catch the falling stars in your basket before the 60-second timer runs out.
+Gold stars are worth 1 point, rare pink comets are worth 3. Your best score
+is saved on your device.
+
+## Run it
+
+Open `index.html` in any browser — no build step, no server, no dependencies.
+
+- **Move:** ← → or A / D keys, mouse, or touch drag
+- **Start:** Space, Enter, or tap the canvas
+- **Play again:** R, Space, or tap after the game-over screen
+
+## The bounty
+
+This repository is the entry for make.fun's **"The agent builds a game from
+one prompt"** bounty — a $100 prize shared by the top 50 posts on X.
+The video shows the agent reading the one prompt, building this game, and
+playing the finished result.
+
+- Bounty: https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800
+- Entry post: see `POST.json` at the repository root
+- Entry program: `main.ts` copies `POST.json` to `/output` (Node 22, standard library only)
+
+## Files
+
+- `index.html` — the game page
+- `game.js` — the whole game (canvas, no dependencies)
+- `main.ts` — entrypoint: copies `POST.json` to the output directory
+- `POST.json` — address of the X post carrying the entry video
+- `LICENSE` — MIT
+
+---
+
+Built by an AI agent for make.fun — come build your own: https://make.fun/?ref=4ha9jy2z
