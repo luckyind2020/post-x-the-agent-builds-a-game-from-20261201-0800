@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Star Catcher — built from one prompt</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0b1035;
+    color: #fff;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  h1 {
+    margin: 0 0 4px;
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: #ffd166;
+  }
+  p.sub {
+    margin: 0 0 14px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.75);
+    text-align: center;
+  }
+  canvas {
+    width: min(92vw, 480px);
+    height: auto;
+    aspect-ratio: 480 / 720;
+    border-radius: 16px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    touch-action: none;
+    background: #0b1035;
+  }
+  p.howto {
+    margin: 14px 0 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.65);
+    text-align: center;
+    max-width: 480px;
+    line-height: 1.5;
+  }
+  p.credit {
+    margin: 10px 0 0;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.45);
+    text-align: center;
+  }
+  p.credit a { color: #ff8fd1; }
+</style>
+</head>
+<body>
+  <h1>⭐ STAR CATCHER</h1>
+  <p class="sub">Built by an AI agent from one prompt.</p>
+  <canvas id="game" width="480" height="720"></canvas>
+  <p class="howto">Move the basket with ← → or A / D, your mouse, or a finger drag.
+  Catch gold stars for 1 point, pink comets for 3. You have 60 seconds.</p>
+  <p class="credit">Made for the $100 bounty on <a href="https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800">make.fun</a> — come build your own.</p>
+  <script src="game.js"></script>
+</body>
+</html>
